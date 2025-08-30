@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Maison Élixir — Mixologie & Shows</title>
+  <meta name="description" content="Soirées découverte, ateliers et shows cocktails — prestations haut de gamme.">
+  <style>
+    :root{--bg:#0f0f10;--card:#0f0f10;--muted:#bfbfbf;--accent:#d9c08a}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;background:linear-gradient(180deg,#070708, #0f0f10);color:#fff;}
+    .container{max-width:1000px;margin:0 auto;padding:40px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:700;letter-spacing:2px}
+    .tag{color:var(--muted);font-size:0.9rem}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;margin-top:40px}
+    .hero h1{font-size:42px;margin:0 0 12px}
+    .hero p{color:var(--muted);line-height:1.6}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.03),rgba(255,255,255,0.02));padding:24px;border-radius:12px}
+    .cta{display:inline-block;margin-top:18px;padding:10px 18px;border-radius:8px;background:var(--accent);color:#000;font-weight:600;text-decoration:none}
+    section{margin-top:36px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .grid .item{background:#0b0b0c;padding:18px;border-radius:10px}
+    footer{margin-top:48px;border-top:1px solid rgba(255,255,255,0.05);padding-top:24px;color:var(--muted);font-size:0.9rem}
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.grid{grid-template-columns:1fr;}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <div class="brand">ELIXIR</div>
+        <div class="tag">Mixologie • Shows • Événementiel</div>
+      </div>
+      <nav aria-label="navigation">
+        <a href="#prestations" style="color:var(--muted);text-decoration:none;margin-right:18px">Prestations</a>
+        <a href="#galerie" style="color:var(--muted);text-decoration:none;margin-right:18px">Galerie</a>
+        <a href="#contact" style="color:var(--muted);text-decoration:none">Contact</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <div>
+        <h1>Maison Élixir — l'art du cocktail français</h1>
+        <p>Soirées découverte, ateliers privés et shows cocktails pour événements de haut standing. Nous créons des expériences gustatives, scénographiques et mémorables.</p>
+        <a class="cta" href="#contact">Demander un devis</a>
+      </div>
+
+      <aside class="card">
+        <h3>Offre clé en main</h3>
+        <p class="tag">Bar mobile • 2 mixologues • 3 cocktails signatures • Verrerie premium</p>
+        <p style="margin-top:12px;color:var(--muted)">À partir de <strong>1 500 €</strong> pour une prestation corporate (sur demande).</p>
+      </aside>
+    </main>
+
+    <section id="prestations">
+      <h2>Nos prestations</h2>
+      <div class="grid" style="margin-top:12px">
+        <div class="item">
+          <h4>Soirée privée</h4>
+          <p class="tag">Expérience intimiste, cocktails signatures, service dédié.</p>
+        </div>
+        <div class="item">
+          <h4>Show & animation</h4>
+          <p class="tag">Performance flair, mise en scène, interactions.</p>
+        </div>
+        <div class="item">
+          <h4>Atelier & team building</h4>
+          <p class="tag">Cours pratiques, dégustation, blind tests.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="galerie">
+      <h2>Galerie</h2>
+      <p class="tag">(Remplacez ces images par vos photos)</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="tag">Pour devis ou collaboration : <a href="mailto:contact@votremail.com" style="color:var(--muted)">contact@votremail.com</a></p>
+    </section>
+
+    <footer>
+      <div>© <span id="year">2025</span> ELIXIR — Tous droits réservés</div>
+      <div style="margin-top:6px;color:var(--muted)">Template simple pour GitHub Pages. Modifiez le fichier <code>index.html</code> et remplacez les textes/images.</div>
+    </footer>
+  </div>
+  <script>document.getElementById('year').innerText=new Date().getFullYear()</script>
+</body>
+</html>
